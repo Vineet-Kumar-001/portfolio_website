@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AIML Engineer Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of an AI/ML engineer focused on applied machine learning, generative models, and production-grade systems."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="site-logo">
+          <span class="logo-mark">λ</span>
+          <div class="logo-text">
+            <span class="logo-name">Vineet Kumar</span>
+            <span class="logo-role">AIML Engineer</span>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#stack">Build</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero" class="hero">
+          <div class="hero-copy">
+            <p class="hero-kicker">Applied AI & ML Engineering</p>
+            <h1 class="hero-title">
+              Building systems that
+              <span class="hero-highlight">learn, adapt, and ship</span>.
+            </h1>
+            <p class="hero-subtitle">
+              I’m an AIML engineer who loves turning research ideas into reliable
+              products. I work end‑to‑end: from data and modeling to deployment,
+              observability, and iteration in the wild.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View projects</a>
+              <a href="#contact" class="btn btn-ghost">Let’s collaborate</a>
+            </div>
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-label">Focus</span>
+                <span class="meta-value">LLMs, recommender systems, MLOps</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Collaboration</span>
+                <span class="meta-value">Product teams, researchers, founders</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <canvas id="hero-canvas" aria-label="Interactive AI constellation"></canvas>
+            <div class="hero-visual-overlay">
+              <p>Move your cursor. The field responds.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="section section-about">
+          <div class="section-header">
+            <h2>About</h2>
+            <p>
+              A quick snapshot of how I think, build, and ship in AI/ML.
+            </p>
+          </div>
+          <div class="about-grid">
+            <div class="about-story card">
+              <h3>Engineer by craft, researcher at heart</h3>
+              <p>
+                I enjoy working at the edge where ideas become systems. My work
+                spans classical ML, deep learning, and generative models, with
+                a strong bias toward production reliability and measurable
+                impact.
+              </p>
+              <p>
+                I care about clean interfaces, clear metrics, and fast
+                feedback‑loops more than chasing the latest model just for the
+                buzz.
+              </p>
+            </div>
+            <div class="about-details">
+              <div class="card">
+                <h3>What I’m good at</h3>
+                <ul class="pill-list">
+                  <li>Designing end‑to‑end ML pipelines</li>
+                  <li>Making research prototypes production‑ready</li>
+                  <li>Evaluating and hardening LLM applications</li>
+                  <li>Working closely with PMs & designers</li>
+                </ul>
+              </div>
+              <div class="card">
+                <h3>What I’m curious about</h3>
+                <ul class="pill-list">
+                  <li>Tool‑using agents & planning</li>
+                  <li>Multimodal models & retrieval</li>
+                  <li>Safety, alignment & evals</li>
+                  <li>Infra that keeps AI honest</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" class="section section-skills">
+          <div class="section-header">
+            <h2>Skills & Stack</h2>
+            <p>
+              From notebooks to production: the tools and systems I’m comfortable
+              owning.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <div class="card">
+              <h3>Applied ML & Modeling</h3>
+              <ul>
+                <li>Supervised & unsupervised learning, sequence models</li>
+                <li>Recommender systems, ranking, personalization</li>
+                <li>LLMs, prompt‑engineering, RAG, fine‑tuning</li>
+                <li>Experiment design, A/B testing, offline metrics</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Data & MLOps</h3>
+              <ul>
+                <li>Feature pipelines, data quality & monitoring</li>
+                <li>Model deployment (batch, real‑time, streaming)</li>
+                <li>Experiment tracking & model registry</li>
+                <li>Observability, drift detection, incident response</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Systems & Infra</h3>
+              <ul>
+                <li>Cloud (AWS/GCP/Azure), containers, Kubernetes</li>
+                <li>REST/GraphQL APIs, microservices</li>
+                <li>Vector databases, feature stores</li>
+                <li>Performance, cost, and reliability trade‑offs</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Languages & Tools</h3>
+              <div class="pill-cloud">
+                <span>Python</span>
+                <span>PyTorch</span>
+                <span>TensorFlow</span>
+                <span>scikit‑learn</span>
+                <span>NumPy</span>
+                <span>pandas</span>
+                <span>SQL</span>
+                <span>Airflow</span>
+                <span>Docker</span>
+                <span>Git</span>
+                <span>Weights &amp; Biases</span>
+                <span>MLflow</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" class="section section-projects">
+          <div class="section-header">
+            <h2>Selected Projects</h2>
+            <p>
+              A few examples of AI/ML systems I’ve designed or contributed to.
+              Names and details can be adapted to your actual work.
+            </p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card card">
+              <div class="project-meta">
+                <span class="badge">LLM · RAG</span>
+                <span class="badge badge-muted">Production</span>
+              </div>
+              <h3>Conversational support copilot</h3>
+              <p>
+                Built an LLM‑powered assistant that helps support agents answer
+                tickets faster by grounding responses in product docs, past
+                conversations, and internal tools.
+              </p>
+              <ul>
+                <li>
+                  Designed retrieval pipeline with hybrid search over structured
+                  and unstructured data.
+                </li>
+                <li>
+                  Implemented safety guardrails, response ranking, and
+                  human‑in‑the‑loop feedback.
+                </li>
+                <li>
+                  Shipped to production with latency & quality SLOs.
+                </li>
+              </ul>
+              <div class="project-footer">
+                <div class="pill-cloud">
+                  <span>LLMs</span>
+                  <span>RAG</span>
+                  <span>TypeScript/Python</span>
+                  <span>PostgreSQL</span>
+                  <span>OpenAI/Anthropic APIs</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card card">
+              <div class="project-meta">
+                <span class="badge">Time‑series</span>
+                <span class="badge badge-muted">Real‑time</span>
+              </div>
+              <h3>Real‑time anomaly detection pipeline</h3>
+              <p>
+                Designed and deployed an anomaly detection system for streaming
+                product metrics, catching regressions before they hit customers.
+              </p>
+              <ul>
+                <li>
+                  Evaluated multiple algorithms (ESD, isolation forests, deep
+                  forecasting) under realistic noise.
+                </li>
+                <li>
+                  Deployed as a low‑latency microservice with alerting hooks.
+                </li>
+                <li>
+                  Reduced time‑to‑detect incidents from hours to minutes.
+                </li>
+              </ul>
+              <div class="project-footer">
+                <div class="pill-cloud">
+                  <span>Python</span>
+                  <span>scikit‑learn</span>
+                  <span>Kafka</span>
+                  <span>FastAPI</span>
+                  <span>Prometheus</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card card">
+              <div class="project-meta">
+                <span class="badge">Recsys</span>
+                <span class="badge badge-muted">Online impact</span>
+              </div>
+              <h3>Personalized content recommendations</h3>
+              <p>
+                Built a recommendation engine that personalizes content feeds
+                using behavioral, semantic, and contextual signals.
+              </p>
+              <ul>
+                <li>
+                  Developed ranking models and candidate generators with clear
+                  offline metrics.
+                </li>
+                <li>
+                  Ran controlled A/B tests to measure lift and guardrail metrics.
+                </li>
+                <li>
+                  Collaborated closely with product & design on success criteria.
+                </li>
+              </ul>
+              <div class="project-footer">
+                <div class="pill-cloud">
+                  <span>PyTorch</span>
+                  <span>Embedding models</span>
+                  <span>Airflow</span>
+                  <span>BigQuery</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="experience" class="section section-experience">
+          <div class="section-header">
+            <h2>Experience</h2>
+            <p>
+              A simplified timeline of internships, roles, and work that shaped
+              how I build AI/ML systems.
+            </p>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Data Science Engineer Intern · Infosys Springboard</h3>
+                <p class="timeline-meta">AIML Internship · Remote / Online</p>
+                <p>
+                  Completed an AIML internship focused on practical data science
+                  and machine learning, working hands‑on with real‑world
+                  datasets.
+                </p>
+                <ul>
+                  <li>
+                    Performed data preprocessing, exploratory data analysis
+                    (EDA), and feature engineering on structured datasets.
+                  </li>
+                  <li>
+                    Built and evaluated regression and classification models in
+                    Python using scikit‑learn.
+                  </li>
+                  <li>
+                    Visualized insights and model behavior with Matplotlib and
+                    Seaborn to communicate findings clearly.
+                  </li>
+                </ul>
+                <p class="timeline-meta">
+                  Skills: Python, Pandas, NumPy, Scikit‑learn, Data Analysis,
+                  EDA, Data Visualization
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>AIML Engineer · Company Name</h3>
+                <p class="timeline-meta">2023 — Present · Location</p>
+                <p>
+                  Leading end‑to‑end development of AI features across
+                  discovery, experimentation, and production.
+                </p>
+                <ul>
+                  <li>
+                    Owned ML roadmap for a key product area in partnership with
+                    PM and design.
+                  </li>
+                  <li>
+                    Shipped features that moved north‑star metrics, not just
+                    model accuracy.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Machine Learning Engineer · Company Name</h3>
+                <p class="timeline-meta">2021 — 2023 · Location</p>
+                <p>
+                  Worked on recommendation, ranking, and large‑scale data
+                  systems in a product environment.
+                </p>
+                <ul>
+                  <li>
+                    Collaborated with data, infra, and product teams to ship
+                    robust ML services.
+                  </li>
+                  <li>
+                    Established best‑practices around experimentation and model
+                    lifecycle management.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Research / Graduate Work</h3>
+                <p class="timeline-meta">Year — Year · Institution</p>
+                <p>
+                  Focused on topics like representation learning, generative
+                  modeling, or optimization (adapt to your background).
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section section-collaboration">
+          <div class="section-header">
+            <h2>How I like to work</h2>
+            <p>
+              What it feels like to collaborate with me on AI/ML projects.
+            </p>
+          </div>
+          <div class="collab-grid">
+            <div class="card">
+              <h3>Clarity over cleverness</h3>
+              <p>
+                I optimize for clear APIs, interpretable dashboards, and shared
+                understanding across engineering, product, and business—not
+                just clever notebooks.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Measure what matters</h3>
+              <p>
+                I like to connect model metrics to real user impact, and make
+                trade‑offs explicit: accuracy vs. latency, cost vs. value,
+                exploration vs. stability.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Curious by default</h3>
+              <p>
+                I ask questions, dig into failure cases, and share learnings
+                early. I see “we don’t know yet” as a starting point, not a
+                blocker.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="stack" class="section section-stack">
+          <div class="section-header">
+            <h2>Core features & tech stack (Phase 2)</h2>
+            <p>
+              A Next.js version of this portfolio focused on smooth 3D, clean
+              content, and reliable collaboration workflows.
+            </p>
+          </div>
+          <div class="stack-grid">
+            <div class="card">
+              <h3>Core experience</h3>
+              <ul>
+                <li>
+                  Hero 3D scene built with React Three Fiber and
+                  <code>@react-three/drei</code>, reactive to mouse and scroll.
+                </li>
+                <li>
+                  Projects grid with filters, plus animated case‑study pages
+                  that highlight problem, approach, and impact.
+                </li>
+                <li>
+                  About section that reads like a narrative, not a buzzword list.
+                </li>
+                <li>
+                  Contact hub with Calendly link and a reliable email form.
+                </li>
+                <li>Sticky nav, keyboard‑friendly, and mobile‑first layout.</li>
+                <li>
+                  Thoughtful SEO/meta so hiring managers can actually discover
+                  the site.
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Implementation details</h3>
+              <ul>
+                <li>
+                  <strong>Stack:</strong> Next.js (React) with the app router for
+                  SSR and routing.
+                </li>
+                <li>
+                  <strong>3D & motion:</strong> React Three Fiber +
+                  <code>@react-three/drei</code> for the scene, GSAP or Framer
+                  Motion for smooth transitions.
+                </li>
+                <li>
+                  <strong>Styling:</strong> Tailwind CSS or modular CSS for
+                  consistent, tweakable design tokens.
+                </li>
+                <li>
+                  <strong>Contact:</strong> Node/Next API route wired to
+                  SendGrid for email delivery.
+                </li>
+                <li>
+                  <strong>Deployment:</strong> Vercel, with previews on every
+                  branch and easy rollbacks.
+                </li>
+                <li>
+                  <strong>Perf:</strong> lazy‑loaded 3D, SSR for content, and
+                  image optimization to keep things fast.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="section section-contact">
+          <div class="section-header">
+            <h2>Let’s talk</h2>
+            <p>
+              Interested in working together, hiring, or just geeking out about
+              AI/ML systems? I’d love to hear from you.
+            </p>
+          </div>
+          <div class="contact-content">
+            <div class="card contact-card">
+              <h3>For hiring managers</h3>
+              <p>
+                I’m especially excited about roles where I can own meaningful
+                slices of the ML lifecycle—data, modeling, and deployment—with
+                enough room to explore and ship.
+              </p>
+              <ul>
+                <li>Send a quick note with context, team, and challenges.</li>
+                <li>
+                  Share a problem you’re facing—I’m happy to outline how I’d
+                  approach it.
+                </li>
+              </ul>
+              <a href="mailto:vineetkumarjee06@gmail.com" class="btn btn-primary"
+                >Email me</a
+              >
+            </div>
+            <div class="card contact-card">
+              <h3>For collaborators</h3>
+              <p>
+                If you’re exploring a new product, research direction, or open
+                source project in AI/ML, I’m open to thoughtful collaborations.
+              </p>
+              <ul>
+                <li>Prototypes with real users, not just benchmarks.</li>
+                <li>Well‑defined scopes and honest constraints.</li>
+              </ul>
+              <div class="social-links">
+                <a
+                  href="https://github.com/Vineet-Kumar-001"
+                  aria-label="GitHub profile"
+                  target="_blank"
+                  rel="noreferrer"
+                  >GitHub</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/vineet-kumar-182a35323"
+                  aria-label="LinkedIn profile"
+                  target="_blank"
+                  rel="noreferrer"
+                  >LinkedIn</a
+                >
+                <a
+                  href="https://t.me/vineetkumar_001"
+                  aria-label="Telegram profile"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Telegram</a
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          © <span id="year"></span> Vineet Kumar. Built with curiosity and a lot
+          of gradient‑descent.
+        </p>
+      </footer>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
+

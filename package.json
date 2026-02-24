@@ -1,0 +1,19 @@
+{
+  "name": "aiml-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio site for an AI/ML engineer with an interactive 3D hero.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "machine-learning",
+    "ai",
+    "threejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
+
